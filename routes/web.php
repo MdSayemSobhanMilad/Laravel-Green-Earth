@@ -21,3 +21,4 @@ Route::post('/service', [ServiceController::class,'store']);
 
 Route::get('/service/{id}/edit', [ServiceController::class, 'edit']);
 Route::put('/service/{id}', [ServiceController::class, 'update']);
+Route::delete('/service/{id}', [ServiceController::class, 'destroy']);

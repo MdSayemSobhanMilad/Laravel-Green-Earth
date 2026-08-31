@@ -57,4 +57,12 @@ class ServiceController extends Controller
         return redirect('/service')
             ->with('success', 'Information updated successfully!');
     }
+
+    public function destroy($id)
+    {
+        Service::delete($id);
+
+        return redirect('/service')
+            ->with('success', 'Information deleted successfully!');
+    }
 }

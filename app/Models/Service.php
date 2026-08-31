@@ -63,4 +63,12 @@ class Service
             ]
         );
     }
+    
+    public static function delete($id)
+    {
+        return DB::delete(
+            'DELETE FROM services WHERE id = ?',
+            [$id]
+        );
+    }
 }
